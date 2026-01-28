@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Section Hero / En-tête -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="tagline">Je suis Abdouroihamane, Développeur en devenir passionné par le web et le design !</p>
+                <a href="#projects" class="btn-primary">Voir mes projets</a>
+            </div>
+            <div class="hero-image">
+                <!-- Remplacez src par votre photo -->
+                <img src="assets/logo.png" alt="logo" class="avatar">
+            </div>
+        </div>
+    </header>
+
+    <!-- Section À propos -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">À propos</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Je m'appelle Fadhul, passionné par la création de sites web modernes et interactifs.</p>
+                    <p>Je suis actuellement étudiant en développement web, et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.</p>
+                    <p>J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+                    <a href="assets/cv.pdf" class="btn-secondary" download>
+                        <i class="fas fa-download"></i> Télécharger mon CV
+                    </a>
+                </div>
+                <div class="section-image">
+                <!-- Remplacez src par votre photo -->
+                <img src="assets/photo.jpg" alt="Photo de Fadhul" class="avatar">
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="projects-grid">
+                <!-- Projet 1 -->
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Mini-jeu interactif</h3>
+                    <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">#html</span>
+                        <span class="tech-tag">#css</span>
+                        <span class="tech-tag">#js</span>
+                    </div>
+                    <button class="btn-view" onclick="viewProject(1)">
+                        <i class="fas fa-eye"></i> Voir
+                    </button>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Portfolio dynamique</h3>
+                    <p>Un portfolio responsive avec animations CSS et interactions JavaScript.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">#html</span>
+                        <span class="tech-tag">#css</span>
+                        <span class="tech-tag">#js</span>
+                    </div>
+                    <button class="btn-view" onclick="viewProject(2)">
+                        <i class="fas fa-eye"></i> Voir
+                    </button>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Application météo</h3>
+                    <p>Une application web de météo utilisant une API externe et des graphiques.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">#html</span>
+                        <span class="tech-tag">#css</span>
+                        <span class="tech-tag">#js</span>
+                    </div>
+                    <button class="btn-view" onclick="viewProject(3)">
+                        <i class="fas fa-eye"></i> Voir
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">Mes Compétences</h2>
+            <div class="skills-container">
+                <div class="skills-column">
+                    <h6 class="skills-subtitle">Soft Skills</h6>
+                    <ul class="skills-list">
+                        <li>
+                            <span>Gestion de projet</span>
+                            <div class="skill-bar"><div class="skill-level Gest_Proj"></div></div>
+                        </li>
+                        <li>
+                            <span>Résolution de problème</span>
+                            <div class="skill-bar"><div class="skill-level Res_Prob"></div></div>
+                        </li>
+                        <li>
+                            <span>Adaptabilité</span>
+                            <div class="skill-bar"><div class="skill-level Adapt"></div></div>
+                        </li>
+                
+                    </ul>
+                </div>
+                
+                <div class="skills-column">
+                    <h6 class="skills-subtitle">Hard Skills</h6>
+                    <ul class="skills-list">
+                        <li>
+                            <span>HTML </span>
+                            <div class="skill-bar"><div class="skill-level html"></div></div>
+                        </li>
+                        <li>
+                            <span>CSS </span>
+                            <div class="skill-bar"><div class="skill-level css"></div></div>
+                        </li>
+                        <li>
+                            <span>JavaScript </span>
+                            <div class="skill-bar"><div class="skill-level js"></div></div>
+                        </li>
+                        <li>
+                            <span>VS Code </span>
+                            <div class="skill-bar"><div class="skill-level vscode"></div></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="contact-title">Vous avez un <span style="color: #0fc4d1;">projet en tête ?</span><br>N'hésitez pas à me <span style="color: #0fc4d1;">contacter</span></h2>
+            
+            <div class="contact-container">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="firstname" placeholder="Votre prénom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="lastname" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Votre message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-paper-plane"></i> Envoyer
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                Designed by Fadhul with HTML CSS JS
+            </p>
+            <p class="footer-copyright">Tous droits réservés - 2025</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Navigation fixe -->
+    <nav class="main-nav">
+        <div class="container">
+            <a href="#" class="nav-logo">Fadhul <span style="color: #0fc4d1;">Abdouroihamane</span></a>
+              <button class="menu-btn" id="menuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links">
+                <a href="#about">À propos</a>
+                <a href="#projects">Projets</a>
+                <a href="#skills">Compétences</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
